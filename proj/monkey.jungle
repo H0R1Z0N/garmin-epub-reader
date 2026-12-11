@@ -1,0 +1,3 @@
+project.manifest = manifest.xml
+base.sourcePath = source;gen
+base.resourcePath = $(base.resourcePath);resources-book

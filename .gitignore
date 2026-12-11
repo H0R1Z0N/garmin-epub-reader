@@ -1,0 +1,12 @@
+*.prg
+*.iq
+*.epub
+bin/
+.settings/
+proj/gen/
+proj/resources-book/
+work/
+out_test/
+_index.tsv
+*.debug.xml
+__pycache__/
